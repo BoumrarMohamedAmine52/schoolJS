@@ -1,5 +1,9 @@
 import express from 'express';
 import morgan from 'morgan';
+import cookieParser from 'cookie-parser';
+import cors from 'cors';
+import helmet from 'helmet';
+
 import globalErrorHandler from './controllers/errorController';
 
 import blogRouter from './routes/blogRoutes';
@@ -7,10 +11,19 @@ import courseRouter from './routes/courseRoutes';
 import enrollemntRouter from './routes/enrollemntRoutes';
 import feedbackRouter from './routes/feedbackRoutes';
 import userRouter from './routes/userRoutes';
+import authRouter from './routes/authRoutes';
 
 const app = express();
 
+app.use(helmet());
+app.use(
+  cors({
+    origin: process.env.CLIENT_URL, // e.g. http://localhost:5173 (never '*')
+    credentials: true, // required so cookies are allowed
+  }),
+);
 app.use(express.json({ limit: '10kb' }));
+app.use(cookieParser());
 
 app.use(morgan('dev'));
 
@@ -19,6 +32,7 @@ app.use('/api/v1/blog', blogRouter);
 app.use('/api/v1/courses', courseRouter);
 app.use('/api/v1/feedbacks', feedbackRouter);
 app.use('/api/v1/enrollemnts', enrollemntRouter);
+app.use('/api/v1/auth', authRouter);
 
 app.all('*', (req, res) => {
   res.status(404).json({

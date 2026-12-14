@@ -8,8 +8,22 @@ import Email from '../utils/email.js';
 
 const signToken = (id) =>
   jwt.sign({ id }, process.env.JWT_SECRET, {
-    expiresIn: process.env.JWT_EXPRING_IN,
+    expiresIn: process.env.JWT_EXPIRES_IN,
+  }); // '7d'
+
+const sendToken = (user, status, res) => {
+  const token = signToken(user._id);
+
+  res.cookie('jwt', token, {
+    httpOnly: true, // JS cannot read it
+    secure: process.env.NODE_ENV === 'production', // HTTPS only in production
+    sameSite: 'lax', // blocks most CSRF
+    maxAge: 7 * 24 * 60 * 60 * 1000,
   });
+
+  user.password = undefined;
+  res.status(status).json({ status: 'success', data: { user } }); // no token in the body
+};
 
 export const signUp = asyncHandler(async (req, res, next) => {
   const newUser = await User.create({
@@ -19,15 +33,17 @@ export const signUp = asyncHandler(async (req, res, next) => {
     passwordConfirm: req.body.passwordConfirm,
   });
 
-  const token = signToken(newUser._id);
+  // const token = signToken(newUser._id);
 
-  res.status(201).json({
-    status: 'Success',
-    token,
-    data: {
-      newUser,
-    },
-  });
+  sendToken(newUser, 201, res);
+
+  // res.status(201).json({
+  //   status: 'Success',
+  //   token,
+  //   data: {
+  //     newUser,
+  //   },
+  // });
 });
 
 export const logIn = asyncHandler(async (req, res, next) => {
@@ -46,16 +62,26 @@ export const logIn = asyncHandler(async (req, res, next) => {
     return next(new AppError('Wrong email or password.', 401));
   }
 
-  const token = signToken(user._id);
+  sendToken(user, 200, res);
 
-  res.status(200).json({
-    status: 'Success',
-    token,
-    data: {
-      user,
-    },
-  });
+  // const token = signToken(user._id);
+
+  // res.status(200).json({
+  //   status: 'Success',
+  //   token,
+  //   data: {
+  //     user,
+  //   },
+  // });
 });
+
+export const logOut = (req, res) => {
+  res.cookie('jwt', 'loggedout', {
+    httpOnly: true,
+    expires: new Date(Date.now() + 5000),
+  });
+  res.status(200).json({ status: 'success' });
+};
 
 export const protect = asyncHandler(async (req, res, next) => {
   let token;

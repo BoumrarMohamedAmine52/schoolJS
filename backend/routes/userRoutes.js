@@ -17,12 +17,6 @@ const Router = express.Router();
 
 Router.get('/', protect, authorizeTo('admin'), getAllUsers);
 
-Router.route('/me')
-  .get(protect, getMe)
-  .patch(protect, uploadUserPhoto, resizeUserPhoto, updateMe);
-
-Router.route('/password').patch(protect, UpdateMyPassword);
-
 Router.route('/:id').get(getUser).patch(updateUser).delete(deleteUser);
 
 export default Router;
