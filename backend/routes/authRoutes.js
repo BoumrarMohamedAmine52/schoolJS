@@ -9,7 +9,7 @@ import {
 const Router = express.Router();
 
 Router.post('/signUp', signUp);
-Router.get('/logIn', logIn);
+Router.post('/logIn', logIn);
 
 Router.get('/forgetPassword', forgetPassword);
 Router.patch('/reset/:resetToken', resetPassword);

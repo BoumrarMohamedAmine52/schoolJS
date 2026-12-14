@@ -103,7 +103,7 @@ userSchema.methods.correctPassword = async function (
   inputPassword,
   userPassword,
 ) {
-  return bcrypt(inputPassword, userPassword);
+  return bcrypt.compare(inputPassword, userPassword);
 };
 
 userSchema.methods.changedPasswordAfter = function (tokenTimestmpIat) {

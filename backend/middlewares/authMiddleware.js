@@ -37,9 +37,12 @@ export const logIn = asyncHandler(async (req, res, next) => {
     return next(new AppError('Please provide email and password.', 400));
   }
 
-  const user = await User.findOne({ email }).select('password');
+  const user = await User.findOne({ email }).select('+password');
 
-  if (!user || !(await user.correctPassword(req.password, user.password))) {
+  if (
+    !user ||
+    !(await user.correctPassword(req.body.password, user.password))
+  ) {
     return next(new AppError('Wrong email or password.', 401));
   }
 
@@ -69,7 +72,7 @@ export const protect = asyncHandler(async (req, res, next) => {
   const secret = new TextEncoder().encode(process.env.JWT_SECRET);
   const { payload } = await jwtVerify(token, secret);
 
-  const currentUser = await User.findById(payload._id);
+  const currentUser = await User.findById(payload.id);
 
   if (!currentUser) {
     return next(
@@ -83,7 +86,7 @@ export const protect = asyncHandler(async (req, res, next) => {
     );
   }
 
-  req.user = { ...currentUser };
+  req.user = currentUser;
   next();
 });
 
