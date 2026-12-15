@@ -1,5 +1,11 @@
-import { addOne, deleteOne, getAll, getOne, updateOne } from './factoryHndler';
-import Course from '../models/courseModel';
+import {
+  addOne,
+  deleteOne,
+  getAll,
+  getOne,
+  updateOne,
+} from './factoryHndler.js';
+import Course from '../models/courseModel.js';
 
 export const getAllCourses = getAll(Course);
 export const getCourse = getOne(Course);

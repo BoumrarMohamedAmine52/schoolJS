@@ -1,5 +1,11 @@
-import Enrollemnt from '../models/enrollemntModel';
-import { addOne, deleteOne, getAll, getOne, updateOne } from './factoryHndler';
+import Enrollemnt from '../models/enrollemntModel.js';
+import {
+  addOne,
+  deleteOne,
+  getAll,
+  getOne,
+  updateOne,
+} from './factoryHndler.js';
 
 export const getAllEnrollemnts = getAll(Enrollemnt);
 export const getEnrollemnt = getOne(Enrollemnt);

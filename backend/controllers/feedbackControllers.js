@@ -1,5 +1,11 @@
-import Feedback from '../models/feedbackModel';
-import { addOne, deleteOne, getAll, getOne, updateOne } from './factoryHndler';
+import Feedback from '../models/feedbackModel.js';
+import {
+  addOne,
+  deleteOne,
+  getAll,
+  getOne,
+  updateOne,
+} from './factoryHndler.js';
 
 export const getAllFeedbacks = getAll(Feedback);
 export const getFeedback = getOne(Feedback);

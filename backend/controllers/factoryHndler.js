@@ -1,5 +1,5 @@
 import asyncHandler from 'express-async-handler';
-import AppError from '../utils/appError';
+import AppError from '../utils/appError.js';
 
 export const getAll = (Model) =>
   asyncHandler(async (req, res, next) => {

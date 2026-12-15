@@ -1,9 +1,9 @@
 import asyncHandler from 'express-async-handler';
 import multer from 'multer';
 import sharp from 'sharp';
-import { deleteOne, getAll, getOne, updateOne } from './factoryHndler';
-import User from '../models/userModel';
-import AppError from '../utils/appError';
+import { deleteOne, getAll, getOne, updateOne } from './factoryHndler.js';
+import User from '../models/userModel.js';
+import AppError from '../utils/appError.js';
 
 export const deleteParamMidd = (req, res, next) => {
   req.body = {

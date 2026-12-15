@@ -5,8 +5,8 @@ import {
   getAllBlogs,
   getBlog,
   updateBlog,
-} from '../controllers/blogControllers';
-import { authorizeTo, protect } from '../middlewares/authMiddleware';
+} from '../controllers/blogControllers.js';
+import { authorizeTo, protect } from '../middlewares/authMiddleware.js';
 
 const Router = express.Router();
 

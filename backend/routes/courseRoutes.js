@@ -5,8 +5,8 @@ import {
   getAllCourses,
   getCourse,
   updateCourse,
-} from '../controllers/courseControllers';
-import { authorizeTo, protect } from '../middlewares/authMiddleware';
+} from '../controllers/courseControllers.js';
+import { authorizeTo, protect } from '../middlewares/authMiddleware.js';
 
 const Router = express.Router();
 

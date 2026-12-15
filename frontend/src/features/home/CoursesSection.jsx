@@ -1,42 +1,48 @@
 import CourseCard from "../../ui/CourseCard";
+import CoursesCardLoading from "../../ui/CoursesCardLoading";
+import { useCourses } from "../courses/useCourses";
 
-const courses = [
-  {
-    level: "Beginner",
-    domain: "Data & AI",
-    title: "Data analysis with Python",
-    instructor: "Samira Khelif",
-    profilePic: "SK",
-    start: "22 Dec",
-    duration: 6,
-    price: 150,
-    rating: 4.9,
-  },
-  {
-    level: "Beginner",
-    domain: "Web development",
-    title: "JavaScript from the ground up",
-    instructor: "Yacine Merabet",
-    profilePic: "YM",
-    start: "19 Dec",
-    duration: 8,
-    price: 120,
-    rating: 4.8,
-  },
-  {
-    level: "Intermediate",
-    domain: "Design",
-    title: "Interface design studio",
-    instructor: "Karim Ouali",
-    profilePic: "KO",
-    start: "31 Dec",
-    duration: 8,
-    price: 160,
-    rating: 4.7,
-  },
-];
+// const courses = [
+//   {
+//     level: "Beginner",
+//     domain: "Data & AI",
+//     title: "Data analysis with Python",
+//     instructor: "Samira Khelif",
+//     profilePic: "SK",
+//     start: "22 Dec",
+//     duration: 6,
+//     price: 150,
+//     rating: 4.9,
+//   },
+//   {
+//     level: "Beginner",
+//     domain: "Web development",
+//     title: "JavaScript from the ground up",
+//     instructor: "Yacine Merabet",
+//     profilePic: "YM",
+//     start: "19 Dec",
+//     duration: 8,
+//     price: 120,
+//     rating: 4.8,
+//   },
+//   {
+//     level: "Intermediate",
+//     domain: "Design",
+//     title: "Interface design studio",
+//     instructor: "Karim Ouali",
+//     profilePic: "KO",
+//     start: "31 Dec",
+//     duration: 8,
+//     price: 160,
+//     rating: 4.7,
+//   },
+// ];
 
 function CoursesSection() {
+  const { courses, isPending } = useCourses;
+
+  if (isPending) return <CoursesCardLoading />;
+
   return (
     <section className="sec tight">
       <div className="wrap">

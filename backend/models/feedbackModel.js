@@ -30,6 +30,6 @@ const feedbackSchema = mongoose.Schema(
   },
 );
 
-const Feedback = mongoose.feedback('Feedback', feedbackSchema);
+const Feedback = mongoose.model('Feedback', feedbackSchema);
 
 export default Feedback;

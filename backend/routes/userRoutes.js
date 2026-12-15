@@ -10,8 +10,8 @@ import {
   UpdateMyPassword,
   updateUser,
   uploadUserPhoto,
-} from '../controllers/userControllers';
-import { authorizeTo, protect } from '../middlewares/authMiddleware';
+} from '../controllers/userControllers.js';
+import { authorizeTo, protect } from '../middlewares/authMiddleware.js';
 
 const Router = express.Router();
 

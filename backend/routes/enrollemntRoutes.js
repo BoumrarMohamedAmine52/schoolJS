@@ -5,8 +5,8 @@ import {
   getAllEnrollemnts,
   getEnrollemnt,
   updateEnrollemnt,
-} from '../controllers/enrollemntControllers';
-import { authorizeTo, protect } from '../middlewares/authMiddleware';
+} from '../controllers/enrollemntControllers.js';
+import { authorizeTo, protect } from '../middlewares/authMiddleware.js';
 
 const Router = express.Router();
 

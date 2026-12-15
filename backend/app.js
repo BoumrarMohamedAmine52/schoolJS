@@ -5,14 +5,14 @@ import cors from 'cors';
 import helmet from 'helmet';
 import rateLimit from 'express-rate-limit';
 
-import globalErrorHandler from './controllers/errorController';
+import globalErrorHandler from './controllers/errorController.js';
 
-import blogRouter from './routes/blogRoutes';
-import courseRouter from './routes/courseRoutes';
-import enrollemntRouter from './routes/enrollemntRoutes';
-import feedbackRouter from './routes/feedbackRoutes';
-import userRouter from './routes/userRoutes';
-import authRouter from './routes/authRoutes';
+import blogRouter from './routes/blogRoutes.js';
+import courseRouter from './routes/courseRoutes.js';
+import enrollemntRouter from './routes/enrollemntRoutes.js';
+import feedbackRouter from './routes/feedbackRoutes.js';
+import userRouter from './routes/userRoutes.js';
+import authRouter from './routes/authRoutes.js';
 
 const app = express();
 
@@ -42,7 +42,7 @@ app.use('/api/v1/feedbacks', feedbackRouter);
 app.use('/api/v1/enrollemnts', enrollemntRouter);
 app.use('/api/v1/auth', authRouter);
 
-app.all('*', (req, res) => {
+app.all('/{*splat}', (req, res) => {
   res.status(404).json({
     status: 'failed',
     message: `Could't find URL : ${req.originalUrl}`,
