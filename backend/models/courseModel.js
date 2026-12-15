@@ -62,6 +62,12 @@ courseSchema.pre('/^findById/', function () {
     select: '-__v -updatedAt',
   });
 });
+
+// courseModel.js
+courseSchema.pre(/^find/, function () {
+  this.populate({ path: 'instructor' });
+});
+
 const Course = mongoose.model('Course', courseSchema);
 
 export default Course;

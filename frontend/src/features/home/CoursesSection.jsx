@@ -39,9 +39,9 @@ import { useCourses } from "../courses/useCourses";
 // ];
 
 function CoursesSection() {
-  const { courses, isPending, isError } = useCourses;
+  const { courses, isPending, isError } = useCourses();
 
-  console.log(courses);
+  console.log("courses", courses);
 
   if (isPending) return <CoursesCardLoading />;
   if (isError) return null;
@@ -59,10 +59,7 @@ function CoursesSection() {
         </div>
         <div className="grid">
           {courses?.map((course) => (
-            <CourseCard
-              course={course}
-              key={course.title.split(" ").join("-")}
-            />
+            <CourseCard course={course} key={course.id} />
           ))}
         </div>
       </div>

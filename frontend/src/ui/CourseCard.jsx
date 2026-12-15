@@ -27,7 +27,7 @@ function CourseCard({ course }) {
             <svg className="i sm" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" />
             </svg>
-            {course.start}
+            {course.startDate}
           </span>
           <span>
             <svg className="i sm" viewBox="0 0 24 24" aria-hidden="true">

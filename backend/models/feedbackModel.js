@@ -30,6 +30,10 @@ const feedbackSchema = mongoose.Schema(
   },
 );
 
+feedbackSchema.pre(/^find/, function () {
+  this.populate({ path: 'user' });
+});
+
 const Feedback = mongoose.model('Feedback', feedbackSchema);
 
 export default Feedback;

@@ -28,6 +28,8 @@ import FeedbacksCardLoading from "../../ui/FeedbacksCardLoading";
 function FeedbacksSection() {
   const { feedbacks, isPending, isError } = useFeedbacks();
 
+  console.log("feedbacks", feedbacks);
+
   if (isPending) return <FeedbacksCardLoading />;
   if (isError) return null;
   if (!feedbacks?.length) return null;
@@ -42,10 +44,7 @@ function FeedbacksSection() {
         </div>
         <div className="ppl">
           {feedbacks.map((feedback) => (
-            <FeedbacksSectionCard
-              feedback={feedback}
-              key={feedback.fullname.split(" ").join("-")}
-            />
+            <FeedbacksSectionCard feedback={feedback} key={feedback.id} />
           ))}
         </div>
       </div>
