@@ -8,3 +8,12 @@ export const getAllCourses = async () => {
     console.log(error.response.message);
   }
 };
+
+export const getUser = async (id) => {
+  try {
+    const { data } = await api.get(`/courses/${id}`);
+    return data.data.doc;
+  } catch (error) {
+    console.log(error.response.message);
+  }
+};

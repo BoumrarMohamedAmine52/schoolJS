@@ -41,6 +41,8 @@ import { useCourses } from "../courses/useCourses";
 function CoursesSection() {
   const { courses, isPending } = useCourses;
 
+  console.log(courses);
+
   if (isPending) return <CoursesCardLoading />;
 
   return (
@@ -54,7 +56,7 @@ function CoursesSection() {
           <button className="btn ghost sm">See all courses</button>
         </div>
         <div className="grid">
-          {courses.map((course) => (
+          {courses?.map((course) => (
             <CourseCard
               course={course}
               key={course.title.split(" ").join("-")}

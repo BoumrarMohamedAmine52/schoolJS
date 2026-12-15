@@ -33,7 +33,7 @@ const courseSchema = mongoose.Schema(
     description: {
       type: String,
     },
-    constent: {
+    content: {
       type: [String],
     },
     thumbnail: {
