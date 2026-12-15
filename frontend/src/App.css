@@ -196,6 +196,7 @@
   background: var(--brand);
   color: var(--brand-ink);
 }
+
 .hd .sp {
   flex: 1;
 }

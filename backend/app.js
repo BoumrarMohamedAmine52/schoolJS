@@ -3,6 +3,7 @@ import morgan from 'morgan';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import helmet from 'helmet';
+import rateLimit from 'express-rate-limit';
 
 import globalErrorHandler from './controllers/errorController';
 
@@ -22,6 +23,13 @@ app.use(
     credentials: true, // required so cookies are allowed
   }),
 );
+
+const limiter = rateLimit({
+  max: 100,
+  windowMs: 60 * 60 * 1000,
+  message: 'Too many requests from this IP, please try again in an hour.',
+});
+
 app.use(express.json({ limit: '10kb' }));
 app.use(cookieParser());
 

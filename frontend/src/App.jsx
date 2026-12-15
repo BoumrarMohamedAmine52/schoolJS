@@ -19,13 +19,13 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<AppLayout />}>
-          <Route index element={<Navigate replace to={"home"} />} />
-          <Route path="home" element={<HomePage />} />
+          <Route index element={<Navigate replace to={"/home"} />} />
+          <Route path="/home" element={<HomePage />} />
           <Route path="courses" element={<Courses />} />
           <Route path="courses/:id" element={<Course />} />
           <Route path="dashboard" element={<Dashboard />} />
-          <Route path="blog" element={<Blogs />} />
-          <Route path="blog/:id" element={<Blog />} />
+          <Route path="blogs" element={<Blogs />} />
+          <Route path="blogs/:id" element={<Blog />} />
           <Route path="profile" element={<Profile />} />
           <Route path="login" element={<Login />} />
           <Route path="signup" element={<Signup />} />
