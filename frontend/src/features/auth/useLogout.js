@@ -7,7 +7,7 @@ export const useLogout = () => {
   const qc = useQueryClient();
 
   const { mutate: logout, isPending } = useMutation({
-    queryfn: logOut,
+    mutationFn: logOut,
     onSuccess: () => {
       qc.clear();
       qc.setQueryData(["me"], null);

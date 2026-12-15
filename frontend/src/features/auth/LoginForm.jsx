@@ -1,6 +1,8 @@
 import { Link } from "react-router";
 import { useForm } from "react-hook-form";
 import InputError from "../../ui/InputError";
+import { errorMessage } from "../../lib/api";
+import { useLogin } from "./useLogin";
 
 function LoginForm() {
   const {
@@ -8,10 +10,9 @@ function LoginForm() {
     handleSubmit,
     formState: { errors },
   } = useForm();
+  const { login, isPending, isError, error } = useLogin();
 
-  const handleOnSubmit = (data) => {
-    console.log(data);
-  };
+  const handleOnSubmit = ({ email, password }) => login({ email, password });
   return (
     <div className="auth-main">
       <div className="auth-box">
@@ -86,7 +87,16 @@ function LoginForm() {
             </Link>
             {/* </button> */}
           </div>
-          <button className="btn block">Log in</button>
+
+          {isError && (
+            <div className="note err" role="alert">
+              <span>{errorMessage(error)}</span>
+            </div>
+          )}
+
+          <button className="btn block" disabled={isPending}>
+            {isPending ? "Logging in..." : "Log in"}
+          </button>
         </form>
       </div>
     </div>

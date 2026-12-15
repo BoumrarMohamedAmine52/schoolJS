@@ -5,29 +5,21 @@ export const getCurrentUser = async () => {
     const { data } = await api.get("/users/me");
     return data.data.user;
   } catch (error) {
-    if (error.response.status === 401) return null;
-    throw error;
+    if (error.response?.status === 401) return null; // not logged in is normal, not an error
+    throw error; // real problems stay errors
   }
 };
 
 export const logIn = async (body) => {
-  try {
-    const { data } = await api.post("/auth/logIn", body);
-    return data.data.user;
-  } catch (error) {
-    console.log(error);
-  }
+  const { data } = await api.post("/auth/logIn", body);
+  return data.data.user;
 };
 
 export const signUp = async (body) => {
-  try {
-    const { data } = await api.post("/auth/signUp", body);
-    return data.data.user;
-  } catch (error) {
-    console.log(error);
-  }
+  const { data } = await api.post("/auth/signUp", body);
+  return data.data.user;
 };
 
 export const logOut = async () => {
-  await api.get("/auth.logOut");
+  await api.post("/auth/logOut");
 };

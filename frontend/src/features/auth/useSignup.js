@@ -2,17 +2,22 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { signUp } from "../../services/apiAuth";
 import { useNavigate } from "react-router";
 
-export const useLogin = () => {
-  const navigate = useNavigate();
+export const useSignup = () => {
   const qc = useQueryClient();
+  const navigate = useNavigate();
 
-  const { mutate: signup, isPending } = useMutation({
+  const {
+    mutate: signup,
+    isPending,
+    error,
+    isError,
+  } = useMutation({
     mutationFn: signUp,
     onSuccess: (user) => {
-      qc.setQueryData(["user"], user);
+      qc.setQueryData(["me"], user);
       navigate("/home", { replace: true });
     },
   });
 
-  return { signup, isPending };
+  return { signup, isPending, error, isError };
 };

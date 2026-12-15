@@ -1,0 +1,187 @@
+[
+  {
+    "_id": "b10000000000000000000001",
+    "title": "Web basics: build a page from scratch",
+    "instructor": "a10000000000000000000002",
+    "domain": "Web development",
+    "level": "Beginner",
+    "price": 90,
+    "startDate": "2027-02-10T09:00:00.000Z",
+    "duration": 4,
+    "description": "Write real HTML and CSS and publish a page you are proud of.",
+    "constent": [
+      "Structure a page with HTML",
+      "Style with CSS",
+      "Layout with flexbox",
+      "Make it work on phones"
+    ],
+    "avgRating": 4.5
+  },
+  {
+    "_id": "b10000000000000000000002",
+    "title": "JavaScript step by step",
+    "instructor": "a10000000000000000000002",
+    "domain": "Web development",
+    "level": "Beginner",
+    "price": 140,
+    "startDate": "2027-03-27T09:00:00.000Z",
+    "duration": 8,
+    "description": "Variables, functions and the DOM, with a small project every week.",
+    "constent": [
+      "Values and control flow",
+      "Functions and scope",
+      "Arrays and objects",
+      "The DOM and events",
+      "Fetching data",
+      "Ship a small app"
+    ],
+    "avgRating": 4.2
+  },
+  {
+    "_id": "b10000000000000000000003",
+    "title": "Server apps with Node",
+    "instructor": "a10000000000000000000002",
+    "domain": "Web development",
+    "level": "Intermediate",
+    "price": 190,
+    "startDate": "2027-04-16T09:00:00.000Z",
+    "duration": 10,
+    "description": "Design an API, store data, protect routes and handle errors properly.",
+    "constent": [
+      "Routing and middleware",
+      "Data models",
+      "Login and roles",
+      "Error handling",
+      "File uploads"
+    ],
+    "avgRating": 4.5
+  },
+  {
+    "_id": "b10000000000000000000004",
+    "title": "Reading spreadsheets like a pro",
+    "instructor": "a10000000000000000000003",
+    "domain": "Data",
+    "level": "Beginner",
+    "price": 70,
+    "startDate": "2027-01-31T09:00:00.000Z",
+    "duration": 4,
+    "description": "Clean messy tables, find patterns, explain them in plain words.",
+    "constent": [
+      "Clean a messy sheet",
+      "Sort and filter",
+      "Pivot tables",
+      "Charts that explain"
+    ],
+    "avgRating": 5.0
+  },
+  {
+    "_id": "b10000000000000000000005",
+    "title": "Data stories with Python",
+    "instructor": "a10000000000000000000003",
+    "domain": "Data",
+    "level": "Intermediate",
+    "price": 160,
+    "startDate": "2027-05-01T09:00:00.000Z",
+    "duration": 8,
+    "description": "Turn raw numbers into a clear written story with charts.",
+    "constent": [
+      "Python for analysts",
+      "Tables with pandas",
+      "Cleaning real data",
+      "Charts",
+      "Writing it up"
+    ],
+    "avgRating": 5.0
+  },
+  {
+    "_id": "b10000000000000000000006",
+    "title": "Prediction without the hype",
+    "instructor": "a10000000000000000000003",
+    "domain": "Data",
+    "level": "Advanced",
+    "price": 230,
+    "startDate": "2027-05-21T09:00:00.000Z",
+    "duration": 12,
+    "description": "Train, test and doubt your models. Learn when a result is not trustworthy.",
+    "constent": [
+      "Train and test splits",
+      "Regression",
+      "Classification",
+      "Overfitting",
+      "Evaluation"
+    ],
+    "avgRating": 4.3
+  },
+  {
+    "_id": "b10000000000000000000007",
+    "title": "Layout and type for screens",
+    "instructor": "a10000000000000000000004",
+    "domain": "Design",
+    "level": "Beginner",
+    "price": 100,
+    "startDate": "2027-01-21T09:00:00.000Z",
+    "duration": 5,
+    "description": "Spacing, type and colour for people who are not designers.",
+    "constent": [
+      "Spacing scales",
+      "Choosing type",
+      "Simple palettes",
+      "Common mistakes"
+    ]
+  },
+  {
+    "_id": "b10000000000000000000008",
+    "title": "Interface design studio",
+    "instructor": "a10000000000000000000004",
+    "domain": "Design",
+    "level": "Intermediate",
+    "price": 170,
+    "startDate": "2027-04-21T09:00:00.000Z",
+    "duration": 8,
+    "description": "Redesign real screens with weekly group critique.",
+    "constent": [
+      "Layout",
+      "Typography",
+      "Colour and contrast",
+      "Design systems",
+      "Prototyping"
+    ],
+    "avgRating": 3.8
+  },
+  {
+    "_id": "b10000000000000000000009",
+    "title": "Everyday conversation, week by week",
+    "instructor": "a10000000000000000000005",
+    "domain": "Languages",
+    "level": "Beginner",
+    "price": 85,
+    "startDate": "2027-02-15T09:00:00.000Z",
+    "duration": 6,
+    "description": "Short daily practice that builds real confidence speaking.",
+    "constent": [
+      "Greetings and introductions",
+      "Ordering and asking",
+      "Talking about your day",
+      "Listening practice"
+    ],
+    "avgRating": 4.0
+  },
+  {
+    "_id": "b10000000000000000000010",
+    "title": "Writing clearly in a second language",
+    "instructor": "a10000000000000000000005",
+    "domain": "Languages",
+    "level": "Intermediate",
+    "price": 110,
+    "startDate": "2027-03-02T09:00:00.000Z",
+    "duration": 6,
+    "description": "Emails, short reports and messages that sound natural.",
+    "constent": [
+      "Structure of an email",
+      "Tone and politeness",
+      "Short reports",
+      "Editing your own text"
+    ],
+    "avgRating": 3.5
+  }
+]

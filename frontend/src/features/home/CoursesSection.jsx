@@ -39,11 +39,13 @@ import { useCourses } from "../courses/useCourses";
 // ];
 
 function CoursesSection() {
-  const { courses, isPending } = useCourses;
+  const { courses, isPending, isError } = useCourses;
 
   console.log(courses);
 
   if (isPending) return <CoursesCardLoading />;
+  if (isError) return null;
+  if (!courses?.length) return null;
 
   return (
     <section className="sec tight">

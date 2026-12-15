@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import InputError from "../../ui/InputError";
 import { useForm } from "react-hook-form";
+import { errorMessage } from "../../lib/api";
 
 function SignupForm() {
   const {
@@ -9,10 +10,9 @@ function SignupForm() {
     getValues,
     formState: { errors },
   } = useForm();
+  const { signup, isPending, isError, error } = useSignup();
 
-  const handleOnSubmit = (data) => {
-    console.log(data);
-  };
+  const handleOnSubmit = (data) => signup(data);
 
   return (
     <div className="auth-main">
@@ -126,7 +126,14 @@ function SignupForm() {
               The passwords do not match.
             </span> */}
           </div>
-          <button className="btn block">Create account</button>
+          {isError && (
+            <div className="note err" role="alert">
+              <span>{errorMessage(error)}</span>
+            </div>
+          )}
+          <button className="btn block" disabled={isPending}>
+            {isPending ? "Creating..." : "Create account"}
+          </button>
         </form>
       </div>
     </div>

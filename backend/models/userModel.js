@@ -48,18 +48,18 @@ const userSchema = mongoose.Schema(
     bio: {
       type: String,
     },
-    courses: [
-      {
-        course: {
-          type: mongoose.Schema.ObjectId,
-          ref: 'Course',
-        },
-        status: {
-          type: String,
-          enum: ['pending', 'active', 'completed'],
-        },
-      },
-    ],
+    // courses: [
+    //   {
+    //     course: {
+    //       type: mongoose.Schema.ObjectId,
+    //       ref: 'Course',
+    //     },
+    //     status: {
+    //       type: String,
+    //       enum: ['pending', 'active', 'completed'],
+    //     },
+    //   },
+    // ],
     passwordChangedAt: {
       type: Date,
     },
@@ -77,13 +77,11 @@ const userSchema = mongoose.Schema(
   },
 );
 
-userSchema.pre('save', async function (next) {
+userSchema.pre('save', async function () {
   if (!this.isModified('password')) return next();
 
   this.password = await bcrypt.hash(this.password, 12);
   this.passwordConfirm = undefined;
-
-  next();
 });
 
 userSchema.pre('save', function () {

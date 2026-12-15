@@ -26,9 +26,12 @@ import FeedbacksCardLoading from "../../ui/FeedbacksCardLoading";
 // ];
 
 function FeedbacksSection() {
-  const { feedbacks, isPending } = useFeedbacks();
+  const { feedbacks, isPending, isError } = useFeedbacks();
 
   if (isPending) return <FeedbacksCardLoading />;
+  if (isError) return null;
+  if (!feedbacks?.length) return null;
+
   return (
     <section className="sec tight">
       <div className="wrap">

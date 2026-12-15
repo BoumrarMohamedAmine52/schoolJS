@@ -1,18 +1,24 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { useLocation, useNavigate } from "react-router";
 import { logIn } from "../../services/apiAuth";
-import { useNavigate } from "react-router";
 
 export const useLogin = () => {
   const qc = useQueryClient();
   const navigate = useNavigate();
+  const from = useLocation().state?.from?.pathname || "/home"; // go back to where they came from
 
-  const { mutate: login, isPending } = useMutation({
-    mutationFn: ({ email, password }) => logIn({ email, password }),
+  const {
+    mutate: login,
+    isPending,
+    error,
+    isError,
+  } = useMutation({
+    mutationFn: logIn, // receives { email, password } directly
     onSuccess: (user) => {
-      qc.setQueryData(["user"], user);
-      navigate("/home", { replace: true });
+      qc.setQueryData(["me"], user);
+      navigate(from, { replace: true });
     },
   });
 
-  return { login, isPending };
+  return { login, isPending, error, isError };
 };

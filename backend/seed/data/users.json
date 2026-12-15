@@ -1,0 +1,366 @@
+[
+  {
+    "_id": "a10000000000000000000001",
+    "fullName": "Quillon Varnesh",
+    "email": "quillon.varnesh@example.test",
+    "password": "pass1234",
+    "role": "admin",
+    "bio": "Runs the school. Not a real person."
+  },
+  {
+    "_id": "a10000000000000000000002",
+    "fullName": "Brevik Tallowmere",
+    "email": "brevik.tallowmere@example.test",
+    "password": "pass1234",
+    "role": "instructor",
+    "bio": "Builds small web tools and teaches the basics slowly and clearly.",
+    "rating": 4.4
+  },
+  {
+    "_id": "a10000000000000000000003",
+    "fullName": "Oriel Fenwhistle",
+    "email": "oriel.fenwhistle@example.test",
+    "password": "pass1234",
+    "role": "instructor",
+    "bio": "Spreadsheet wrangler turned data teacher. Loves a tidy chart.",
+    "rating": 4.8
+  },
+  {
+    "_id": "a10000000000000000000004",
+    "fullName": "Maddox Pelloran",
+    "email": "maddox.pelloran@example.test",
+    "password": "pass1234",
+    "role": "instructor",
+    "bio": "Interface designer who runs the weekly critique sessions.",
+    "rating": 3.8
+  },
+  {
+    "_id": "a10000000000000000000005",
+    "fullName": "Ysolde Crankshaw",
+    "email": "ysolde.crankshaw@example.test",
+    "password": "pass1234",
+    "role": "instructor",
+    "bio": "Language coach. Believes every lesson should end with a conversation.",
+    "rating": 3.8
+  },
+  {
+    "_id": "a10000000000000000000006",
+    "fullName": "Nimbus Hartwell",
+    "email": "nimbus.hartwell@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Learning in the evenings.",
+    "courses": [
+      {
+        "course": "b10000000000000000000009",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000007",
+    "fullName": "Tallis Orrowby",
+    "email": "tallis.orrowby@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000010",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000008",
+    "fullName": "Peregrine Dunmoor",
+    "email": "peregrine.dunmoor@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Switching careers, one course at a time.",
+    "courses": [
+      {
+        "course": "b10000000000000000000010",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000001",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000009",
+    "fullName": "Zephra Kittleby",
+    "email": "zephra.kittleby@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000001",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000004",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000010",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000010",
+    "fullName": "Lorcan Ashgrove",
+    "email": "lorcan.ashgrove@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000003",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000009",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000002",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000011",
+    "fullName": "Fenna Brindlemoor",
+    "email": "fenna.brindlemoor@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Here for the weekend classes.",
+    "courses": [
+      {
+        "course": "b10000000000000000000002",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000004",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000012",
+    "fullName": "Corvin Dalloway",
+    "email": "corvin.dalloway@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000010",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000013",
+    "fullName": "Isolde Pennywick",
+    "email": "isolde.pennywick@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Learning in the evenings.",
+    "courses": [
+      {
+        "course": "b10000000000000000000008",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000009",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000014",
+    "fullName": "Hobart Quillfeather",
+    "email": "hobart.quillfeather@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Here for the weekend classes.",
+    "courses": [
+      {
+        "course": "b10000000000000000000010",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000008",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000006",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000015",
+    "fullName": "Mirabel Stonehollow",
+    "email": "mirabel.stonehollow@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000002",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000005",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000016",
+    "fullName": "Dorian Wickersham",
+    "email": "dorian.wickersham@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Here for the weekend classes.",
+    "courses": [
+      {
+        "course": "b10000000000000000000008",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000005",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000017",
+    "fullName": "Tamsin Fairweather",
+    "email": "tamsin.fairweather@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000009",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000018",
+    "fullName": "Rufus Gallowglass",
+    "email": "rufus.gallowglass@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000006",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000003",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000019",
+    "fullName": "Odalys Thistledown",
+    "email": "odalys.thistledown@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000002",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000020",
+    "fullName": "Barnaby Lockhart",
+    "email": "barnaby.lockhart@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Switching careers, one course at a time.",
+    "courses": [
+      {
+        "course": "b10000000000000000000006",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000010",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000021",
+    "fullName": "Seraphine Mossgrove",
+    "email": "seraphine.mossgrove@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "Switching careers, one course at a time.",
+    "courses": [
+      {
+        "course": "b10000000000000000000002",
+        "status": "completed"
+      },
+      {
+        "course": "b10000000000000000000010",
+        "status": "pending"
+      },
+      {
+        "course": "b10000000000000000000005",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000022",
+    "fullName": "Emrys Tolliver",
+    "email": "emrys.tolliver@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000010",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000008",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "_id": "a10000000000000000000023",
+    "fullName": "Winnow Ashcombe",
+    "email": "winnow.ashcombe@example.test",
+    "password": "pass1234",
+    "role": "student",
+    "bio": "",
+    "courses": [
+      {
+        "course": "b10000000000000000000001",
+        "status": "active"
+      },
+      {
+        "course": "b10000000000000000000008",
+        "status": "active"
+      }
+    ]
+  }
+]

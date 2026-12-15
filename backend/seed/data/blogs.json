@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "e10000000000000000000001",
+    "title": "How to read an error message",
+    "content": "Most beginners treat an error as a verdict. It is closer to a note from a colleague pointing at the exact line.\n\nStart at the top, find the first line that mentions your own file, and read it twice. The message says what the computer expected and what it found instead.\n\nWrite down your guess before you change anything. If it was wrong, you learned something. If it was right, you fixed it in a minute.",
+    "likesCount": 41
+  },
+  {
+    "_id": "e10000000000000000000002",
+    "title": "Why every course starts with a small project",
+    "content": "Slides feel productive. A project shows what you really understood.\n\nIn week one you ship something tiny. It is ugly and it works. After that, every lesson improves the same project, so each idea has somewhere to live.",
+    "likesCount": 30
+  },
+  {
+    "_id": "e10000000000000000000003",
+    "title": "Choosing your first programming language",
+    "content": "The best first language is the one you will still be using in three months.\n\nFor websites, pick JavaScript. For data, pick Python. Switching later is easier than you fear because the ideas carry over.",
+    "likesCount": 57
+  },
+  {
+    "_id": "e10000000000000000000004",
+    "title": "Notes from a design critique",
+    "content": "Critique is a skill. The goal is to describe what you see, not to say what you like.\n\nStudents who learned to say 'the eye goes to the price first' improved faster than those who said 'it looks nice'.",
+    "likesCount": 12
+  },
+  {
+    "_id": "e10000000000000000000005",
+    "title": "Ten minutes a day beats three hours on Sunday",
+    "content": "Short, regular practice is easier on your memory than long, rare sessions.\n\nPick a fixed time, a tiny goal and stop when the goal is done. Come back tomorrow.",
+    "likesCount": 44
+  },
+  {
+    "_id": "e10000000000000000000006",
+    "title": "What to do when you are stuck",
+    "content": "Stuck is a normal state, not a failure. Shrink the problem until it fits in one sentence, then test one guess at a time.\n\nIf you are still stuck after twenty minutes, ask. A good question includes what you tried and what you expected.",
+    "likesCount": 25
+  },
+  {
+    "_id": "e10000000000000000000007",
+    "title": "Spreadsheets are underrated",
+    "content": "Before reaching for code, try a pivot table. You will often find the answer in five minutes and learn what question you really had.",
+    "likesCount": 18
+  },
+  {
+    "_id": "e10000000000000000000008",
+    "title": "How we pick start dates",
+    "content": "Classes start on Mondays so the first week has a full five days of practice. We keep groups small so every assignment gets a real reply.",
+    "likesCount": 9
+  }
+]

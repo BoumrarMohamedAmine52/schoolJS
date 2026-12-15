@@ -8,5 +8,5 @@ export default defineConfig({
     apply: "serve",
   },
   plugins: [react()],
-  server: { proxy: { "/api": "http://localhost:3000" } }, // your Express port
+  server: { proxy: { "/api": "http://localhost:5000" } }, // your Express port
 });
